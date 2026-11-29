@@ -30,7 +30,7 @@ int main(){
         }
         if (IsMouseButtonPressed(MOUSE_BUTTON_RIGHT)){
             Vector2 position = GetMousePosition();
-            cout << simulation.GetCellvalue(position.y / cell_size , position.x / cell_size) << '\n';
+            cout << simulation.GetBlockValue(position.y / cell_size , position.x / cell_size) << '\n';
         }
         if (IsKeyPressed(KEY_ENTER)){
             // Start simulation

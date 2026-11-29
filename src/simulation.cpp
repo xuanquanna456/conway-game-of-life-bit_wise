@@ -12,13 +12,16 @@ void Simulation::SetCellValue(int row , int col , int value){
 int Simulation::GetCellvalue(int row , int col){
     return grid.bit_GetValue(row , col);
 }
+uint64_t Simulation::GetBlockValue(int row , int col){
+    return grid.get_block_value(row , col);
+}
 
 int Simulation::countLiveNeighbours(int row , int col){
     return grid.CountLiveNeighbour(row , col);
 }
 
 void Simulation::Update(){
-    if (is_running) grid.Update();
+    if (is_running) grid.bit_update();
 }
 
 void Simulation::Fill_Random(){

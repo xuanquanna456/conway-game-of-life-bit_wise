@@ -9,6 +9,7 @@ class Simulation{
         void SetCellValue(int row , int col , int value);
         int GetCellvalue(int row , int col);
         int countLiveNeighbours(int row , int col);
+        uint64_t GetBlockValue(int row , int col);
         void Update();
         void Fill_Random();
         void Update_direction(int d_row1 , int d_col1);

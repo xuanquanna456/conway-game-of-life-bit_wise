@@ -4,7 +4,7 @@
 namespace config{
     inline constexpr int SCREEN_WIDTH = 1280;
     inline constexpr int SCREEN_HEIGHT = 800;
-    inline constexpr int cell_size = 64;
+    inline constexpr int cell_size = 40;
     inline Color grey = {29 , 29 , 29 , 255};
     inline Color grid_line = {45, 45, 45, 255};
     inline Color green = {0 , 255 , 0 , 255};
